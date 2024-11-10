@@ -44,7 +44,7 @@ We demonstrate the potential of fine-tuned LLMs in realistic text generation whi
 ## Additional Features
 
 ### Internal Links
-- For more details, see the [Model Training](./Model Training) page.
+- For more details, see the [Model Training](./Model%20Training) page.
 - Refer to the [Evaluation Details](./Evaluation) page for comprehensive metrics.
 
 ### External Links
