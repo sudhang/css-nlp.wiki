@@ -63,12 +63,12 @@ Some key findings were based on previous research^[See Radford et al., 2018].
 ---
 
 ## References
-[^1]: Alec Radford, Karthik Narasimhan, Tim Salimans, and Ilya Sutskever. 2018. Improving Language Understanding by Generative Pre-Training. [Paper Link](https://s3-us-west-2.amazonaws.com/openai-assets/research-covers/language-unsupervised/language_understanding_paper.pdf)
-[^2]: Edward J. Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, et al. 2021. LoRA: Low-Rank Adaptation of Large Language Models. [arXiv Link](https://arxiv.org/abs/2106.09685)
-[^3]: Tim Dettmers, Artidoro Pagnoni, Ari Holtzman, and Luke Zettlemoyer. 2023. QLoRA: Efficient Finetuning of Quantized LLMs. [arXiv Link](https://arxiv.org/abs/2305.14314)
-[^4]: Leo Gao et al. 2020. The Pile: An 800GB Dataset of Diverse Text for Language Modeling. [arXiv Link](https://arxiv.org/abs/2101.00027)
-[^6]: Guilherme Penedo et al. 2023. The RefinedWeb Dataset for Falcon LLM: Outperforming Curated Corpora with Web Data. [arXiv Link](https://arxiv.org/abs/2306.01116)
-[^7]: Philipp Singer. 2023. While quantization can degrade inference accuracy, it can also act as a cheap way of adding regularization. [Twitter Link](https://twitter.com/ph_singer/status/1681961743096901634)
-[^10]: Andrew Thompson. 2019. 10,700 articles from the front page of the Times. [Dataset Link](https://components.one/datasets/above-the-fold)
-[^11]: Hugo Touvron et al. 2023. LLaMA: Open and Efficient Foundation Language Models. [arXiv Link](https://arxiv.org/abs/2302.13971)
-[^12]: Various Authors. 2023. Human Evaluation is Gold Standard. [arXiv Link](https://arxiv.org/abs/2307.09288)
+1. Alec Radford, Karthik Narasimhan, Tim Salimans, and Ilya Sutskever. 2018. Improving Language Understanding by Generative Pre-Training. [Paper Link](https://s3-us-west-2.amazonaws.com/openai-assets/research-covers/language-unsupervised/language_understanding_paper.pdf)
+1. Edward J. Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, et al. 2021. LoRA: Low-Rank Adaptation of Large Language Models. [arXiv Link](https://arxiv.org/abs/2106.09685)
+1. Tim Dettmers, Artidoro Pagnoni, Ari Holtzman, and Luke Zettlemoyer. 2023. QLoRA: Efficient Finetuning of Quantized LLMs. [arXiv Link](https://arxiv.org/abs/2305.14314)
+1. Leo Gao et al. 2020. The Pile: An 800GB Dataset of Diverse Text for Language Modeling. [arXiv Link](https://arxiv.org/abs/2101.00027)
+1. Guilherme Penedo et al. 2023. The RefinedWeb Dataset for Falcon LLM: Outperforming Curated Corpora with Web Data. [arXiv Link](https://arxiv.org/abs/2306.01116)
+1. Philipp Singer. 2023. While quantization can degrade inference accuracy, it can also act as a cheap way of adding regularization. [Twitter Link](https://twitter.com/ph_singer/status/1681961743096901634)
+1. Andrew Thompson. 2019. 10,700 articles from the front page of the Times. [Dataset Link](https://components.one/datasets/above-the-fold)
+1. Hugo Touvron et al. 2023. LLaMA: Open and Efficient Foundation Language Models. [arXiv Link](https://arxiv.org/abs/2302.13971)
+1. Various Authors. 2023. Human Evaluation is Gold Standard. [arXiv Link](https://arxiv.org/abs/2307.09288)
