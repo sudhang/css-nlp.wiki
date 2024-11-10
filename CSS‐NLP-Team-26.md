@@ -44,8 +44,8 @@ We demonstrate the potential of fine-tuned LLMs in realistic text generation whi
 ## Additional Features
 
 ### Internal Links
-- For more details, see the [Model Training](./Model_Training.md) page.
-- Refer to the [Evaluation Details](./Evaluation.md) page for comprehensive metrics.
+- For more details, see the [Model Training](./Model Training) page.
+- Refer to the [Evaluation Details](./Evaluation) page for comprehensive metrics.
 
 ### External Links
 - Visit the [GitHub Repository](https://github.com/sudhang/css-nlp) for source code.
