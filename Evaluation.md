@@ -45,4 +45,4 @@ While automated metrics like BLEU offer quantitative insights, human evaluation 
 ---
 
 ## References
-For more details on the evaluation setup, visit the [Model Training](./Model_Training.md) page.
+For more details on the evaluation setup, visit the [Model Training](./Model_Training) page.
