@@ -51,9 +51,6 @@ We demonstrate the potential of fine-tuned LLMs in realistic text generation whi
 - Visit the [GitHub Repository](https://github.com/sudhang/css-nlp) for source code.
 - Explore [HuggingFace](https://huggingface.co/) for pretrained models and tools.
 
-### Images
-![Sample Graph](https://via.placeholder.com/400?text=Sample+Graph)
-
 ### Footnotes
 Some key findings were based on previous research^[See Radford et al., 2018].
 
@@ -66,5 +63,4 @@ Some key findings were based on previous research^[See Radford et al., 2018].
 ---
 
 ## References
-1. [Radford et al., 2018](https://s3-us-west-2.amazonaws.com/openai-assets/research-covers/language-unsupervised/language_understanding_paper.pdf)
-2. [Hugging Face Blog on Text Generation](https://huggingface.co/blog/how-to-generate)
+1. [Hugging Face Blog on Text Generation](https://huggingface.co/blog/how-to-generate)
